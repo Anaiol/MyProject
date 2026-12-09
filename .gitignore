@@ -1,0 +1,40 @@
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vsconfig
+
+# Compiled / build output
+Binaries/
+Build/
+!Build/**/*.ico
+Intermediate/
+DerivedDataCache/
+Saved/
+
+# Plugin build output
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# Precompiled / object files
+*.pdb
+*.obj
+*.o
+*.dll
+*.exe
+*.lib
+*.exp
+*.ilk
+*.pch
+
+# Misc
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
